@@ -13,7 +13,7 @@
 <!--
   KEEP THIS PAGE TRUE TO THE APP (docs/STORE.md). It describes the app as it is in version 1.4.0 (January 2027): no account, progress only
   on the device, purchases through Apple, rewarded videos through AdMob (with consent in the EEA/UK; started and preloaded
-  at launch), crash reports through Sentry and, with the play statistics, one message per first-time step (Milestones: step, play time, day, iPhone or iPad), game statistics through GameAnalytics (with consent in the EEA/UK/CH) with its
+  at launch), crash reports through Sentry and, with the play statistics, one message per first-time step (Milestones: step, play time, day, iPhone or iPad; events: taking part, stage, time), game statistics through GameAnalytics (with consent in the EEA/UK/CH) with its
   identifiers (user ID, IDFV, IDFA once tracking is allowed - its privacy manifest: linked data, tracking domain).
   When a service or what it collects changes, change both languages, the App Privacy answers in App Store Connect
   (docs/STORE.md) and the date.
@@ -77,9 +77,12 @@
   <p>If play statistics are on, the app also sends Sentry one short message the first time you finish the tutorial, open
   the second site on Clover Island, expand a site, watch a rewarded video or reach a new island: which step it was, how long
   you had played until then, how many days after your first start it was, whether you play on an iPhone or an iPad, the app
-  version and the random installation number that crash reports carry too. It contains no name, no saved game, no
-  location and no advertising identifier, and we use it only to see how far and how fast players get. In the EEA, the UK and Switzerland the app sends it only with your consent to the play
-  statistics (Art. 6(1)(a) GDPR). You can switch it off at any time: Settings › Play statistics.</p>
+  version and the random installation number that crash reports carry too. During the limited-time events it sends such
+  messages as well: that an event was open to you, that you took part, certain stages you reached and where you stood at the
+  end, with the time you had played in the event and the hours since you first entered it. These messages contain no name, no
+  saved game, no location and no advertising identifier, and we use them only to see how far and how fast players get. In
+  the EEA, the UK and Switzerland the app sends them only with your consent to the play statistics (Art. 6(1)(a) GDPR). You
+  can switch them off at any time: Settings › Play statistics.</p>
   <h2>Game statistics (GameAnalytics)</h2>
   <p>The app sends game events (for example tutorial steps, sites opened, purchases by product and price, videos
   watched) with device information (model, iOS version, language) to GameAnalytics ApS (Denmark), so that we can see
@@ -169,8 +172,11 @@
   das Tutorial abschließt, auf Clover Island den zweiten Standort eröffnest, einen Standort expandierst, ein
   Belohnungsvideo ansiehst oder eine neue Insel erreichst: welcher Schritt es war, wie lange du bis dahin gespielt hast, wie
   viele Tage seit deinem ersten Start vergangen sind, ob du auf einem iPhone oder iPad spielst, die App-Version und die
-  zufällige Installationsnummer, die auch die Absturzberichte tragen. Sie enthält keinen Namen, keinen Spielstand, keinen
-  Ort und keine Werbe-ID; wir sehen damit nur, wie weit und wie schnell Spieler vorankommen. Im EWR, im Vereinigten
+  zufällige Installationsnummer, die auch die Absturzberichte tragen. Auch während der zeitlich
+  begrenzten Events sendet sie solche Meldungen: dass ein Event für dich offen war, dass du teilgenommen hast, bestimmte
+  erreichte Stufen und dein Stand am Ende, jeweils mit deiner Spielzeit im Event und den Stunden seit deinem ersten
+  Betreten. Diese Meldungen enthalten keinen Namen, keinen Spielstand, keinen Ort und keine Werbe-ID; wir sehen damit nur,
+  wie weit und wie schnell Spieler vorankommen. Im EWR, im Vereinigten
   Königreich und in der Schweiz sendet die App sie nur mit deiner Einwilligung in die Spielstatistik (Art. 6 Abs. 1
   lit. a DSGVO). Du kannst sie jederzeit abschalten: Einstellungen › Spielstatistik.</p>
   <h2>Spielstatistik (GameAnalytics)</h2>
